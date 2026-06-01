@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.shopify.com)",
+      "PowerShell(Start-Process \"C:\\\\claude\\\\jjweb\\\\index.html\")",
+      "PowerShell(python --version)",
+      "PowerShell(node --version; npx --version)",
+      "PowerShell(Start-Process powershell -ArgumentList \"-NoExit\", \"-Command\", \"cd 'C:\\\\claude\\\\jjweb'; npx serve . -l 3000\")",
+      "PowerShell(Start-Sleep -Seconds 3; Start-Process \"http://localhost:3000\")",
+      "WebSearch",
+      "WebFetch(domain:unsplash.com)",
+      "PowerShell(gh *)",
+      "PowerShell(winget *)"
+    ]
+  }
+}
